@@ -4,9 +4,10 @@ Interested in software development, data, developer tools, and computer vision. 
 
 ### Technologies
 
-<p align="left">
+
+<p align="center">
   <img
-    src="https://skillicons.dev/icons?i=ts,js,python,java,c,ruby,php,html,css,react,rails,docker,linux,git,mysql,postgres,nginx"
+        src="https://skillicons.dev/icons?i=python,ts,js,java,c,ruby,php,react,rails,docker,linux,nginx,git,postgres,mysql&perline=15"
     alt="Technologies and tools"
   />
 </p>
