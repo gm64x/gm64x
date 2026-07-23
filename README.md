@@ -10,8 +10,9 @@ Interested in software development, data, developer tools, and computer vision. 
 
 ### Projects
 
-- **GUY** — A VS Code extension that generates interactive control-flow graphs for Python code.
-- **Media Rental System** — A full-stack application built with Ruby on Rails, React, and MariaDB.
+- **[GUY](https://github.com/gm64x/guy-vscode)** — A VS Code extension that generates interactive control-flow graphs for Python code.
+- **[Media Rental System](https://github.com/gm64x/cs-idsw)** — A full-stack application built with Ruby on Rails, React, and MariaDB.
+- **[Computer Networks Projects](https://github.com/gm64x/cs-redc)** — A Docker-based web infrastructure using NGINX, Spring, Moodle, PostgreSQL, and MariaDB, alongside research on software-defined networking.
 - **[RayLibContainer](https://github.com/gm64x/RayLibContainer)** — A Docker-based environment for C development with Raylib.
 
 ### Contact
