@@ -1,11 +1,10 @@
-<div align="center">
+### Software Engineer with a Background in Mechatronics
 
-
-### Computer Science student at IFSP with a technical background in Mechatronics.
 
 <p style="text-align: justify";>
   Interested in software development, data, developer tools, and computer vision.
-  Seeking a technology internship to contribute and grow as a developer.
+    Seeking a technology internship to contribute and grow as a developer.
+
 </p>
 
 <p align="center">
@@ -14,7 +13,6 @@
     alt="Technologies and tools"
   />
 
-</div>
 
 ### Projects
 
