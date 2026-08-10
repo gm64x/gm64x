@@ -42,4 +42,4 @@
 
 ### Contact
 
-[LinkedIn](https://linkedin.com/in/gm64x) · [Email](mailto:gb.miguel@outlook.com)
+[Email](mailto:gb.miguel@outlook.com) · [Schedule a meeting](https://cal.eu/gm64x)
